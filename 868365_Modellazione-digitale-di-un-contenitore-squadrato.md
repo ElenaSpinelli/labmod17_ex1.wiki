@@ -28,3 +28,21 @@ A questo punto, converti il tuo cilindro in EditPoly , seleziona tutti gli spigo
 Ripeti questa operazione altre tre volte in modo da avere degli spigoli orizzontali a: z=104; z=100; z=92
 
 Dopodiché evidenzia gli spigoli come nella seguente immagine:![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_01%20dividi%20connect%20edges%20a%20varie%20altezze%20e%20evidenzia%20quella.png)
+
+Dopo aver evidenziato i suddetti spigoli, scalali sul piano xy prendendo come riferimento la foto retrostante
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_02%20scala%20spigoli%20selezionati%20su%20piano%20xy.png)
+
+Selezionare l'intero cilindro e attivando l'Angle Snap Toggle ruotare di 15° intorno all'asse z l'intera figura 
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_03%20ruota%2015%20gradi%20con%20angle%20snap.png)
+
+### 3. Iniziamo a squadrare l'oggetto
+
+Selezionare lo spigolo indicato nella seguente immagine... ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_08%20mirrors%20not%20visible%20and%20select%20an%20%20edges.png)
+
+...e cambiare le coordinate dello spigolo con X:-30,5mm ; Y:-30,5mm cliccando col tasto destro del mouse sull'icona del tool "Sposta"
+
+Continuare cambiando le coordinate x e y anche dei due spigoli adiacenti come mostrato nelle immagini:
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_11%20sposta%20secondo%20spigolo.png)
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_12%20sposta%20terzo%20spigolo.png)
+
+
