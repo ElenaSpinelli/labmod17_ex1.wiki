@@ -4,7 +4,7 @@
 
 ### 1. Impostare le foto
 
-Prima di iniziare a modellare, bisogna impostare in maniera corretta le fotografie che useremo come riferimento:
+Prima di iniziare a modellare, è necessario impostare in maniera corretta le fotografie che useremo come riferimento:
 
 - Creare un piano (piano001) di dimensioni 67x140 mm e impostare come bitmap la seguente foto tramite il material editor
 https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/ref/868365_prospetto.jpg
@@ -14,30 +14,30 @@ https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/ref/8683
 
 - Spostare il piano002 al centro degli assi e ruotare il piano001 in modo da farlo diventare perpendicolare al piano xy (dopodiché, affiancare il piano001 al piano002)
 
-- Clonare il piano001, ruotandolo intorno all'asse z di -90 gradi in modo da avere due "pareti" con cui modellare. 
+- Clonare il piano001, ruotandolo intorno all'asse z di -90° in modo da avere due "pareti" con cui modellare. 
 
 Il risultato così ottenuto dovrebbe essere questo: ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/various/868365_PROVA01_%20INSERIMENTO%20IMMAGINI_1.png)
 
-### 2. Si parte da un cilindro   
+### 2. Cominciamo da un cilindro   
 
 Per iniziare a modellare, creare al centro degli assi xy un cilindro con questi parametri:
 - raggio= 33,5 mm
 - altezza= 113 mm
 - sides= 12
 
-A questo punto, converti il tuo cilindro in EditPoly , seleziona tutti gli spigoli paralleli all'asse z e clicca su connect edges (per creare un nuovo spigolo che intersechi alla stessa altezza tutti gli spigoli da te selezionati); dopodiché muovi il nuovo spigolo orizzontale sull'asse z in modo che abbia z=105 mm
+A questo punto, convertire il tuo cilindro in EditPoly , selezionare tutti gli spigoli paralleli all'asse z e cliccare su connect edges (questo per creare un nuovo spigolo che intersechi alla stessa altezza tutti gli spigoli  selezionati); in seguito muovere il nuovo spigolo orizzontale sull'asse z in modo che abbia z=105 mm.
 
-Ripeti questa operazione altre tre volte in modo da avere degli spigoli orizzontali a: z=104; z=100; z=92
+Ripetere questa operazione altre tre volte in modo da avere degli spigoli orizzontali a: z=104; z=100; z=92
 
-Dopodiché evidenzia gli spigoli come nella seguente immagine:![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_01%20dividi%20connect%20edges%20a%20varie%20altezze%20e%20evidenzia%20quella.png)
+Dopodiché evidenziare gli spigoli come nella seguente immagine:![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_01%20dividi%20connect%20edges%20a%20varie%20altezze%20e%20evidenzia%20quella.png)
 
-Dopo aver evidenziato i suddetti spigoli, scalali sul piano xy prendendo come riferimento la foto retrostante
+Dopo aver evidenziato i suddetti spigoli, scalarli sul piano xy prendendo come riferimento la foto retrostante
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_02%20scala%20spigoli%20selezionati%20su%20piano%20xy.png)
 
 Selezionare l'intero cilindro e attivando l'Angle Snap Toggle ruotare di 15° intorno all'asse z l'intera figura 
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_03%20ruota%2015%20gradi%20con%20angle%20snap.png)
 
-Selezionando Polygon sotto a Edit Poly, selezionare la base superiore del cilindro ed eliminarla.
+Selezionare tramite Polygon (sotto a Edit Poly) la base superiore del cilindro ed eliminarla.
 
 ### 3. Iniziamo a squadrare l'oggetto
 
@@ -61,13 +61,13 @@ Trasformare l'oggetto così ottenuto in una Edit Poly.
 
 ### 4. Ultimi ritocchi
 
-Seleziona tutti gli spigoli paralleli all'asse z che partono dalla base, clicca su Connect e crea altri due spigoli orizzontali rispettivamente a z=3 e a z=7
+Selezionare tutti gli spigoli paralleli all'asse z che partono dalla base, cliccare su Connect e creare altri due spigoli orizzontali rispettivamente a z=3 e a z=7
 ![](https://github.com/ElenaSpinelli/labmod17_ex1/blob/master/img/tutorial/868365_PROVA03_JAR_16%20connect%20selezionando%20edges%202.png)
 
-Seleziona poi tutti i vertici della base dell'oggetto e scalali sul piano xy, facendo riferimento alle foto; poi fare lo stesso con la seconda fila di vertici dal basso.
+Selezionare poi tutti i vertici della base dell'oggetto e scalarli sul piano xy, facendo riferimento alle foto; poi fare lo stesso con la seconda fila di vertici dal basso.
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_18%20seleziona%20vertici%20secondi%20pi%C3%B9%20in%20basso%20e%20scala%20su%20piano%20xy.png)
 
-Seleziona l'intero oggetto e clicca sul comando Shell sotto Modifica e imposta Outside=0 e Inside=5.
+Selezionare l'intero oggetto e cliccare sul comando Shell sotto Modifica e impostare Outside=0 e Inside=5.
 
 A questo punto basta aggiungere qualche spigolo orizzontale nei punti che vogliamo che rimangano più spigolosi e applicare il comando Turbosmooth all'oggetto, con valore 1.
 
@@ -92,21 +92,21 @@ Cliccare su Edit poly e selezionare tutti gli spigoli verticali, cliccare poi su
 - z=26
 - z=32
 
-Cancella la base del cilindro, seleziona poi Border, seleziona il bordo della base e clicca su Cap, in modo da avere una base non segmentata
+Cancellare la base del cilindro, selezionare poi Border, selezionare il bordo della base e clicca su Cap, in modo da avere una base non segmentata
 
 
 ### 2. Modelliamo con l'aiuto delle foto
 
 
-Seleziona le due file di vertici più in basso e scalale sul piano xy aiutandoti con le foto (nelle foto si vede la base bianca del tappo all'interno del barattolo)
+Selezionare le due file di vertici più in basso e scalarle sul piano xy aiutandoti con le foto (nelle foto si vede la base bianca del tappo all'interno del barattolo)
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_TAPPO_10%20seleziona%20ultime%20due%20file%20di%20vertici%20e%20rendi%20di%20nuovo%20visibili%20le%20foto%20con%20unhide%20by%20name.png)
 
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_TAPPO_11%20scala%20sul%20piano%20xy.png)
 
-Ripeti poi l'operazione con altre due file di vertici
+Ripetere poi l'operazione con altre due file di vertici
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_TAPPO_12%20ripeti%20operazione%20con%20altre%20due%20file%20di%20vertici.png)
 
-Ripeti l'operazione con le restanti file di vertici
+Ripetere l'operazione con le restanti file di vertici
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_TAPPO_13%20ripeti%20operazione%20con%20un'altra%20file%20di%20vertici.png)
 
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_TAPPO_14%20ripeti%20operazione%20con%20un'altra%20file%20di%20vertici.png)
@@ -118,7 +118,7 @@ Seleziona poi tutti i vertici sulla parte superiore del cilindro e muovili verso
 
 ### 3. Ultimi ritocchi
 
-Seleziona l'intero oggetto e clicca sul comando Shell sotto Modifica e imposta Outside=0 e Inside=5.
+Selezionare l'intero oggetto e cliccare sul comando Shell sotto Modifica e impostare Outside=0 e Inside=5.
 
 A questo punto basta aggiungere qualche spigolo orizzontale nei punti che vogliamo che rimangano più spigolosi e applicare il comando Turbosmooth all'oggetto, con valore 1.
 
