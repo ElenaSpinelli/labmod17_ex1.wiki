@@ -61,6 +61,17 @@ Trasformare l'oggetto così ottenuto in una Edit Poly.
 
 ### Ultimi ritocchi
 
+Seleziona tutti gli spigoli paralleli all'asse z che partono dalla base, clicca su Connect e crea altri due spigoli orizzontali rispettivamente a z=3 e a z=7
+![](https://github.com/ElenaSpinelli/labmod17_ex1/blob/master/img/tutorial/868365_PROVA03_JAR_16%20connect%20selezionando%20edges%202.png)
+
+Seleziona poi tutti i vertici della base dell'oggetto e scalali sul piano xy, facendo riferimento alle foto; poi fare lo stesso con la seconda fila di vertici dal basso.
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_18%20seleziona%20vertici%20secondi%20pi%C3%B9%20in%20basso%20e%20scala%20su%20piano%20xy.png)
+
+Seleziona l'intero oggetto e clicca sul comando Shell sotto Modifica e imposta Outside=0 e Inside=5.
+
+A questo punto basta aggiungere qualche spigolo orizzontale nei punti che vogliamo che rimangano più spigolosi e applicare il comando Turbosmooth all'oggetto, con valore 1.
+
+Il barattolo è così finito.
 
 
-
+## Tappo
