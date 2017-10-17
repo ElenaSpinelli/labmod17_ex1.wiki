@@ -75,3 +75,53 @@ Il barattolo è così finito.
 
 
 ## Tappo
+
+### 1. Iniziamo da un cilindro
+
+Nascondere il barattolo e sistemare le foto all'altezza del barattolo
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_TAPPO_02%20abbassa%20foto.png)
+
+Creare un cilindro, centrato sulle assi x e y (z=0) di raggio 33,5mm,  di altezza 37mm e di 12 sides e 3 cap segments.
+
+Cliccare su Edit poly e selezionare tutti gli spigoli verticali, cliccare poi su Connect e creare 7 nuovi spigoli a:
+- z=12
+- z=13
+- z=17
+- z=18
+- z=21
+- z=26
+- z=32
+
+Cancella la base del cilindro, seleziona poi Border, seleziona il bordo della base e clicca su Cap, in modo da avere una base non segmentata
+
+
+### 2. Modelliamo con l'aiuto delle foto
+
+
+Seleziona le due file di vertici più in basso e scalale sul piano xy aiutandoti con le foto (nelle foto si vede la base bianca del tappo all'interno del barattolo)
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_TAPPO_10%20seleziona%20ultime%20due%20file%20di%20vertici%20e%20rendi%20di%20nuovo%20visibili%20le%20foto%20con%20unhide%20by%20name.png)
+
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_TAPPO_11%20scala%20sul%20piano%20xy.png)
+
+Ripeti poi l'operazione con altre due file di vertici
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_TAPPO_12%20ripeti%20operazione%20con%20altre%20due%20file%20di%20vertici.png)
+
+Ripeti l'operazione con le restanti file di vertici
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_TAPPO_13%20ripeti%20operazione%20con%20un'altra%20file%20di%20vertici.png)
+
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_TAPPO_14%20ripeti%20operazione%20con%20un'altra%20file%20di%20vertici.png)
+
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_TAPPO_15%20ripeti%20operazione%20con%20l'ultima%20file%20di%20vertici.png)
+
+Seleziona poi tutti i vertici sulla parte superiore del cilindro e muovili verso l'alto sull'asse z
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_TAPPO_15%20seleziona%20vertici%20sopra%20e%20muovili%20sul'asse%20z.png)
+
+### 3. Ultimi ritocchi
+
+Seleziona l'intero oggetto e clicca sul comando Shell sotto Modifica e imposta Outside=0 e Inside=5.
+
+A questo punto basta aggiungere qualche spigolo orizzontale nei punti che vogliamo che rimangano più spigolosi e applicare il comando Turbosmooth all'oggetto, con valore 1.
+
+
+La modellazione è così conclusa, basterà muovere il tappo sull'asse z in modo da non farlo coincidere con il barattolo.
+
