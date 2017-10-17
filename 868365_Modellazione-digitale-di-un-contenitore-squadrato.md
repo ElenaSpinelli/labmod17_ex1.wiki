@@ -6,7 +6,7 @@
 
 Prima di iniziare a modellare, bisogna impostare in maniera corretta le fotografie che useremo come riferimento:
 
-- Creare un piano001 (piano001) di dimensioni 67x140 mm e impostare come bitmap la seguente foto tramite il material editor
+- Creare un piano (piano001) di dimensioni 67x140 mm e impostare come bitmap la seguente foto tramite il material editor
 https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/ref/868365_prospetto.jpg
 
 - Creare un secondo piano (piano002) di dimensioni 67x67 mm e impostare come bitmap la seguente foto tramite il material editor
@@ -37,6 +37,8 @@ Dopo aver evidenziato i suddetti spigoli, scalali sul piano xy prendendo come ri
 Selezionare l'intero cilindro e attivando l'Angle Snap Toggle ruotare di 15° intorno all'asse z l'intera figura 
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_03%20ruota%2015%20gradi%20con%20angle%20snap.png)
 
+Selezionando Polygon sotto a Edit Poly, selezionare la base superiore del cilindro ed eliminarla.
+
 ### 3. Iniziamo a squadrare l'oggetto
 
 Selezionare lo spigolo indicato nella seguente immagine... ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_08%20mirrors%20not%20visible%20and%20select%20an%20%20edges.png)
@@ -46,5 +48,19 @@ Selezionare lo spigolo indicato nella seguente immagine... ![](https://raw.githu
 Continuare cambiando le coordinate x e y anche dei due spigoli adiacenti come mostrato nelle immagini:
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_11%20sposta%20secondo%20spigolo.png)
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_12%20sposta%20terzo%20spigolo.png)
+
+Creare adesso un primo mirror attraverso il comando Simmetry, posizionare lo specchio al centro delle assi xy e ruotare lo specchio intorno all'asse z in modo da specchiare l'angolo del cilindro modificato su uno dei due spigoli adiacenti a quello modificato.
+
+Creare poi un altro mirror con un altro livello Simmetry, posizionare questo secondo specchio al centro delle assi xy e ruotarlo intorno all'asse z in modo da specchiare i due angoli modificati del cilindro (ottenuti dal passaggio precedente) sui restanti due spigoli in modo da avere quattro spigoli modificati su tutti gli angoli del cilindro come nella seguente immagine:
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_06%20sistema%20gli%20specchi%20perpendicolarmente%20in%20modo%20da%20riflettere%20l'angolo%20che%20modifichi%20su%20tutti%20gli%20altri%20tre.png)
+
+A questo punto, dopo aver selezionato tutto l'oggetto, cercare e cliccare "Xform" nel menù a tendina sotto Modifica.
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_14%20select%20all%20and%20search%20for%20xform%20e%20poi%20clicca%20di%20nuovo%20su%20edit%20poly.png)
+
+Trasformare l'oggetto così ottenuto in una Edit Poly.
+
+### Ultimi ritocchi
+
+
 
 
