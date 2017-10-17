@@ -1,5 +1,7 @@
 # Modellazione digitale di un contenitore squadrato
 
+## Barattolo
+
 ### 1. Impostare le foto
 
 Prima di iniziare a modellare, bisogna impostare in maniera corretta le fotografie che useremo come riferimento:
