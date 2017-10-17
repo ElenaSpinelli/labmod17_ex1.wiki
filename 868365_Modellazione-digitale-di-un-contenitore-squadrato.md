@@ -59,7 +59,7 @@ A questo punto, dopo aver selezionato tutto l'oggetto, cercare e cliccare "Xform
 
 Trasformare l'oggetto così ottenuto in una Edit Poly.
 
-### Ultimi ritocchi
+### 4. Ultimi ritocchi
 
 Seleziona tutti gli spigoli paralleli all'asse z che partono dalla base, clicca su Connect e crea altri due spigoli orizzontali rispettivamente a z=3 e a z=7
 ![](https://github.com/ElenaSpinelli/labmod17_ex1/blob/master/img/tutorial/868365_PROVA03_JAR_16%20connect%20selezionando%20edges%202.png)
