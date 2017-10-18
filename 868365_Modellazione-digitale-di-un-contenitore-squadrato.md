@@ -49,9 +49,9 @@ Continuare cambiando le coordinate x e y anche dei due spigoli adiacenti come mo
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_11%20sposta%20secondo%20spigolo.png)
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_12%20sposta%20terzo%20spigolo.png)
 
-Creare adesso un primo mirror attraverso il comando Simmetry, posizionare lo specchio al centro delle assi xy e ruotare lo specchio intorno all'asse z in modo da specchiare l'angolo del cilindro modificato su uno dei due spigoli adiacenti a quello modificato.
+Creare adesso un primo mirror attraverso il comando Symmetry, posizionare lo specchio al centro delle assi xy e ruotare lo specchio intorno all'asse z in modo da specchiare l'angolo del cilindro modificato su uno dei due spigoli adiacenti a quello modificato.
 
-Creare poi un altro mirror con un altro livello Simmetry, posizionare questo secondo specchio al centro delle assi xy e ruotarlo intorno all'asse z in modo da specchiare i due angoli modificati del cilindro (ottenuti dal passaggio precedente) sui restanti due spigoli in modo da avere quattro spigoli modificati su tutti gli angoli del cilindro come nella seguente immagine:
+Creare poi un altro mirror con un altro livello Symmetry, posizionare questo secondo specchio al centro delle assi xy e ruotarlo intorno all'asse z in modo da specchiare i due angoli modificati del cilindro (ottenuti dal passaggio precedente) sui restanti due spigoli in modo da avere quattro spigoli modificati su tutti gli angoli del cilindro come nella seguente immagine:
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex1/master/img/tutorial/868365_PROVA03_JAR_06%20sistema%20gli%20specchi%20perpendicolarmente%20in%20modo%20da%20riflettere%20l'angolo%20che%20modifichi%20su%20tutti%20gli%20altri%20tre.png)
 
 A questo punto, dopo aver selezionato tutto l'oggetto, cercare e cliccare "Xform" nel menù a tendina sotto Modifica.
